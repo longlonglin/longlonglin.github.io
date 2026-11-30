@@ -28,6 +28,7 @@ Longlong Lin is an **Associate Professor** at [Southwest University](http://cis.
 PS: CD/CS is Community Detection (i.e., Graph Clustering)/Community Search
 ---
 
+实验室主页：https://swu-graph-lab.github.io/
 
 ## 📢 招生信息 (Recruitment)
 
