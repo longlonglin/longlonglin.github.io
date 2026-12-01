@@ -29,12 +29,17 @@ redirect_from:
     <span class="student-year">2025级</span> 
     <ul style="list-style: none; padding-left: 65px; margin-top: -22px;">
      <li>  王奕涵 <span class="pub-tag">KDD (CCF-A会议)</span> <span class="pub-tag">ACM MM (CCF-A会议)</span> </li>
+       <li>  邓海棋 <span class="pub-tag">AAAI (CCF-A会议)</span>  </li>
+       <li>  何宣伟 <span class="pub-tag">AAAI (CCF-A会议)</span> </li>
     </ul>
 
   <div style="margin-top: 10px; border-top: 1px dashed #eee; padding-top: 10px;">
     <span class="student-year">2024级</span> 
         <ul style="list-style: none; padding-left: 65px; margin-top: -22px;">
      <li> 张佑安 <span class="pub-tag">KDD (CCF-A会议)</span> </li>
+       <li>张昀初 <span class="pub-tag">AAAI (CCF-A会议) (本科生)</span> <span class="destination">→ XXXXX</span></li>
+         <li>葛东轩 <span class="pub-tag">AAAI (CCF-A会议) (本科生)</span> <span class="destination">→ XXXXX</span></li>
+          <li>邝小雅 <span class="pub-tag">AAAI (CCF-A会议) (本科生)</span> <span class="destination">→ XXXXX</span></li>
     </ul>
 
   <div style="margin-top: 10px; border-top: 1px dashed #eee; padding-top: 10px;">
@@ -43,7 +48,7 @@ redirect_from:
       <li>欧熙 <span class="pub-tag">TKDE (CCF-A期刊)</span> <span class="destination">→ 厦门大学读博士</span></li>
       <li>李泉澳 <span class="pub-tag">TKDE (CCF-A期刊)</span> <span class="pub-tag">ICDE (CCF-A会议)</span> <span class="destination">→ 四川航天技术研究院(航天七院)</span></li>
        <li>陈智轩 <span class="pub-tag">TII (中科院一区Top) (本科生)</span> <span class="destination">→ xxxxx</span></li>
-      <li>瞿嘉亿 <span class="pub-tag">待中 (本科生)</span> <span class="destination">→ XXXXX</span></li>
+      <li>瞿嘉亿 <span class="pub-tag">AAAI (CCF-A会议) (本科生)</span> <span class="destination">→ XXXXX</span></li>
     </ul>
     <span class="student-year">2022级</span>
     <ul style="list-style: none; padding-left: 65px; margin-top: -22px;">
