@@ -12,10 +12,12 @@ redirect_from:
 
 # 👨‍🏫 About Me
 
-Longlong Lin is an **Associate Professor** at [Southwest University](http://cis.swu.edu.cn/info/1014/2195.htm). He received his Ph.D. from Huazhong University of Science and Technology (HUST) in 2022, affiliated with [Prof. Hai Jin](https://scholar.google.com/citations?hl=zh-CN&user=o02W0aEAAAAJ)'s research team and supervised by [Prof. Pingpeng Yuan](http://faculty.hust.edu.cn/ppyuan/zh_CN/index/1624441/list/index.htm) and [Prof. Dongxiao Yu](https://www.cs.sdu.edu.cn/info/1070/5367.htm). Since 2018, he has been co-supervised by [Prof. Rong-Hua Li](https://ronghuali.github.io/ronghuali.html) from Beijing Institute of Technology. His research results have been regularly published in top-tier CCF-A venues across multiple areas, including data management and databases (**SIGMOD, VLDB, ICDE, TKDE**), data mining and artificial intelligence (**KDD, WWW, ACM MM, AAAI**).
+Longlong Lin is an **Associate Professor** at [Southwest University](http://cis.swu.edu.cn/info/1014/2195.htm). He received his Ph.D. from Huazhong University of Science and Technology (HUST) in 2022, affiliated with [Prof. Hai Jin](https://scholar.google.com/citations?hl=zh-CN&user=o02W0aEAAAAJ)'s research team and supervised by [Prof. Pingpeng Yuan](http://faculty.hust.edu.cn/ppyuan/zh_CN/index/1624441/list/index.htm) and [Prof. Dongxiao Yu](https://www.cs.sdu.edu.cn/info/1070/5367.htm). Since 2018, he has been co-supervised by [Prof. Rong-Hua Li](https://ronghuali.github.io/ronghuali.html) from Beijing Institute of Technology. His research results have been regularly published in top-tier venues across multiple areas, including data management and databases (**SIGMOD, VLDB, ICDE, TKDE**) and data mining and artificial intelligence (**KDD, WWW, ACM MM, AAAI**).
 
 
-> 📧 **Open for Collaboration**: If you are interested in collaborating or would like to have a chat, please feel free to [email me](mailto:longlonglin@swu.edu.cn).
+> 🔬 **Research Group**: [SWU Graph Lab](https://swu-graph-lab.github.io/) — Research on Graph Mining, Graph Machine Learning, and Large Language Models.
+>
+> 📧 **Open for Collaboration**: If you are interested in our research or potential collaborations, please feel free to [contact me](mailto:longlonglin@swu.edu.cn).
 
 ---
 
@@ -28,7 +30,6 @@ Longlong Lin is an **Associate Professor** at [Southwest University](http://cis.
 PS: CD/CS is Community Detection (i.e., Graph Clustering)/Community Search
 ---
 
-实验室主页：https://swu-graph-lab.github.io/
 
 ## 📢 招生信息 (Recruitment)
 
@@ -108,14 +109,17 @@ ps: 希望同学具备较强的主动性和学习能力，不接受躺平和平�
 
 ---
 
-## 📜 专利 (Selected Patents)
 
-| 状态 | 专利名称 |
+
+## 📜 Patents
+
+| Status | Patent Title |
 | :--- | :--- |
-| **授权** | 一种基于子图电导的社区搜索方法 |
-| **授权** | 一种电子商务网络中用于商品推荐的社区搜索方法 |
-| **实审** | 一种基于多模型伪标签生成与结构特征联合优化的图结构增强方法 |
-| **实审** | 一种基于属性二部图相似性搜索的商品推荐方法 |
-| **实审** | 一种基于去偏拓扑属性意识的图神经网络训练方法 |
-| **实审** | 一种基于大语言模型超边校正的文本属性超图聚类方法 |
 | **实审** | 一种融合大模型与异配图聚类的诈骗团伙识别方法及系统 |
+| **实审** | 一种基于大语言模型超边校正的文本属性超图聚类方法 |
+| **实审** | 一种基于去偏拓扑属性意识的图神经网络训练方法 |
+| **实审** | 一种基于属性二部图相似性搜索的商品推荐方法 |
+| **实审** | 一种基于多模型伪标签生成与结构特征联合优化的图结构增强方法 |
+| **授权** | 一种电子商务网络中用于商品推荐的社区搜索方法 |
+| **授权** | 一种基于子图电导的社区搜索方法 |
+
