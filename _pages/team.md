@@ -38,7 +38,7 @@ redirect_from:
   <div style="margin-top: 10px; border-top: 1px dashed #eee; padding-top: 10px;">
     <span class="student-year">2024级</span> 
         <ul style="list-style: none; padding-left: 65px; margin-top: -22px;">
-     <li> 张佑安 <span class="pub-tag">KDD (CCF-A会议)</span> </span> <span class="pub-tag">2026年国家奖学金</span> </li>
+     <li> 张佑安 <span class="pub-tag">KDD (CCF-A会议)</span> <span class="pub-tag">2026年国家奖学金</span> </li>
        <li>张昀初 <span class="pub-tag">AAAI (CCF-A会议) (本科生)</span> <span class="destination">→ XXXXX</span></li>
          <li>葛东轩 <span class="pub-tag">AAAI (CCF-A会议) (本科生)</span> <span class="destination">→ XXXXX</span></li>
           <li>邝小雅 <span class="pub-tag">AAAI (CCF-A会议) (本科生)</span> <span class="destination">→ XXXXX</span></li>
