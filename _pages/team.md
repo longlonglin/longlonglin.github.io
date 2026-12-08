@@ -36,7 +36,7 @@ redirect_from:
   <div style="margin-top: 10px; border-top: 1px dashed #eee; padding-top: 10px;">
     <span class="student-year">2024级</span> 
         <ul style="list-style: none; padding-left: 65px; margin-top: -22px;">
-     <li> 张佑安 <span class="pub-tag">KDD (CCF-A会议)</span> </li>
+     <li> 张佑安 <span class="pub-tag">KDD (CCF-A会议)</span> </span> <span class="pub-tag">2026年国家奖学金</span> </li>
        <li>张昀初 <span class="pub-tag">AAAI (CCF-A会议) (本科生)</span> <span class="destination">→ XXXXX</span></li>
          <li>葛东轩 <span class="pub-tag">AAAI (CCF-A会议) (本科生)</span> <span class="destination">→ XXXXX</span></li>
           <li>邝小雅 <span class="pub-tag">AAAI (CCF-A会议) (本科生)</span> <span class="destination">→ XXXXX</span></li>
@@ -75,7 +75,7 @@ redirect_from:
 
   <div class="award-item">
     <span class="award-year">2026</span> 
-    <strong>西南大学硕士生优秀毕业论文</strong>  <br>
+    <strong>西南大学硕士生优秀毕业论文、重庆计算机学会优秀硕士学位论文</strong>  <br>
     <small>李泉澳《基于高阶切分的属性图社区挖掘算法研究与应用》</small>
   </div>
 
