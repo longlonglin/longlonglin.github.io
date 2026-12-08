@@ -18,7 +18,7 @@ redirect_from:
   .destination { color: #666; font-style: italic; font-size: 0.9em; }
 </style>
 
- ## 👥 Students (还有部分未发表论文的, 保（考）研清华大学、中山大学、电子科技大学、同济大学、中国传媒大学、深圳大學等) 
+ 👥 Students (还有部分未发表论文的, 保（考）研清华大学、中山大学、电子科技大学、同济大学、中国传媒大学、深圳大學等) 
 
 
 <div style="background: #fff; padding: 20px; border: 1px solid #eee; border-radius: 8px;">
@@ -68,7 +68,7 @@ redirect_from:
 
 ---
 
-## 🏆 Selected Awards (指导学生获奖)
+🏆 Selected Awards (指导学生获奖)
 
 <div class="award-list" style="margin-top: 20px;">
 
