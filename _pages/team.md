@@ -70,7 +70,7 @@ redirect_from:
 
 ---
 
-🏆 Selected Awards (指导学生获奖)
+ 🏆 Selected Awards (指导学生获奖)
 
 <div class="award-list" style="margin-top: 20px;">
 
