@@ -114,7 +114,7 @@ A full list of publications can be found at [<i class="fa fa-graduation-cap"></i
 
   <li>
     <span class="pub-id"></span>
-  Quanao Li,  <span class="author-self">Longlong Lin</span>, Zeli Wang, Li Ni, Jin Zhao, Ruikun Luo, Rong-Hua Li. HonorCut: Higher-order Attributed Normalized Cut for Neural Attributed Graph Clustering. ICDE, 2027.
+  Quanao Li,  <span class="author-self">Longlong Lin</span>*, Zeli Wang, Li Ni, Jin Zhao, Ruikun Luo, Rong-Hua Li. HonorCut: Higher-order Attributed Normalized Cut for Neural Attributed Graph Clustering. ICDE, 2027.
     <span class="badge badge-ccfa">CCF-A会议</span>
     <span class="badge badge-info">ACCEPT</span>
   </li>
@@ -125,7 +125,7 @@ A full list of publications can be found at [<i class="fa fa-graduation-cap"></i
 
 <li>
     <span class="pub-id"></span>
-    Yunchu Zhang (本科生), <span class="author-self">Longlong Lin</span>, Yihan Wang, Li Ni.
+    Yunchu Zhang (本科生), <span class="author-self">Longlong Lin</span>*, Yihan Wang, Li Ni.
     HICut: Hyperedge Inhomogeneity Learning with NCut Optimization for Attributed Hypergraph Clustering.
     AAAI, 2027.
     <span class="badge badge-ccfa">CCF-A会议</span>
@@ -134,7 +134,7 @@ A full list of publications can be found at [<i class="fa fa-graduation-cap"></i
 
 <li>
     <span class="pub-id"></span>
-    Xiaoya Kuang (本科生), <span class="author-self">Longlong Lin</span>, Ruikun Luo, Ya Li, Tao Jia.
+    Xiaoya Kuang (本科生), <span class="author-self">Longlong Lin</span>*, Ruikun Luo, Ya Li, Tao Jia*.
     HoSAFC: Adaptive Structure-Attribute Fusion with Cut-Guided Learning for Attributed Bipartite Graph Clustering.
     AAAI, 2027.
     <span class="badge badge-ccfa">CCF-A会议</span>
@@ -143,7 +143,7 @@ A full list of publications can be found at [<i class="fa fa-graduation-cap"></i
 
 <li>
     <span class="pub-id"></span>
-    Jiayi Qu (本科生), <span class="author-self">Longlong Lin</span>.
+    Jiayi Qu (本科生), <span class="author-self">Longlong Lin</span>*.
     DUET: Dual-Axis View Differentiation for Deep Graph Clustering.
     AAAI, 2027.
     <span class="badge badge-ccfa">CCF-A会议</span>
@@ -152,7 +152,7 @@ A full list of publications can be found at [<i class="fa fa-graduation-cap"></i
 
 <li>
     <span class="pub-id"></span>
-    Dongxuan Ge (本科生), <span class="author-self">Longlong Lin</span>.
+    Dongxuan Ge (本科生), <span class="author-self">Longlong Lin</span>*.
     BiLCS: Dual-View Cut Learning with Bipartite-aware Local Conductance for Attributed Bipartite Community Search.
     AAAI, 2027.
     <span class="badge badge-ccfa">CCF-A会议</span>
@@ -161,7 +161,7 @@ A full list of publications can be found at [<i class="fa fa-graduation-cap"></i
 
 <li>
     <span class="pub-id"></span>
-    Zeli Wang, Jintao Zhai, Shuyin Xia, <span class="author-self">Longlong Lin</span>, Yi Wang, Guoyin Wang.
+    Zeli Wang, Jintao Zhai, Shuyin Xia*, <span class="author-self">Longlong Lin</span>*, Yi Wang, Guoyin Wang.
     Granular-Ball Communities for Robust Graph Learning under Label Noise.
     AAAI, 2027.
     <span class="badge badge-ccfa">CCF-A会议</span>
@@ -211,7 +211,7 @@ A full list of publications can be found at [<i class="fa fa-graduation-cap"></i
 
   <li>
     <span class="pub-id"></span>
-    Zhixuan Chen (本科生), Xinyu Liu, <span class="author-self">Longlong Lin</span>, Tao Jia. Effective and Efficient Temporal Graph Neural Networks via Polynomial Spectral Sparsification. IEEE TII, 2026.
+    Zhixuan Chen (本科生), Xinyu Liu, <span class="author-self">Longlong Lin</span>*, Tao Jia*. Effective and Efficient Temporal Graph Neural Networks via Polynomial Spectral Sparsification. IEEE TII, 2026.
     <span class="badge badge-cas1">中科院一区</span>
     <details style="display: inline-block;">
       <summary class="cite-btn"><i class="fa fa-quote-right"></i> Cite</summary>
@@ -230,7 +230,7 @@ A full list of publications can be found at [<i class="fa fa-graduation-cap"></i
 
   <li>
     <span class="pub-id"></span>
-    Xi Ou, <span class="author-self">Longlong Lin</span>, Zeli Wang, Pingpeng Yuan, Rong-Hua Li. Scalable Similarity Search over Large Attributed Bipartite Graphs. IEEE TKDE, 2026.
+    Xi Ou, <span class="author-self">Longlong Lin</span>*, Zeli Wang, Pingpeng Yuan, Rong-Hua Li. Scalable Similarity Search over Large Attributed Bipartite Graphs. IEEE TKDE, 2026.
     <span class="badge badge-ccfa">CCF-A期刊</span>
     <details style="display: inline-block;">
       <summary class="cite-btn"><i class="fa fa-quote-right"></i> Cite</summary>
@@ -249,7 +249,7 @@ A full list of publications can be found at [<i class="fa fa-graduation-cap"></i
 
   <li>
     <span class="pub-id"></span>
-    Zeli Wang, Jie Li, Zhiqiu Ye, <span class="author-self">Longlong Lin</span>, Mengdi Wang, Guoyin Wang. Attribute-augmented PPR Meets Self-loops: Simple yet Effective Defending Graph Neural Networks. IEEE/CAA JAS, 2026.
+    Zeli Wang, Jie Li, Zhiqiu Ye, <span class="author-self">Longlong Lin</span>*, Mengdi Wang, Guoyin Wang. Attribute-augmented PPR Meets Self-loops: Simple yet Effective Defending Graph Neural Networks. IEEE/CAA JAS, 2026.
     <span class="badge badge-cas1">中科院一区</span>
     <span class="badge badge-info">ACCEPT</span>
   </li>
@@ -278,7 +278,7 @@ A full list of publications can be found at [<i class="fa fa-graduation-cap"></i
 
   <li>
     <span class="pub-id"></span>
-    Zeli Wang, Yifan Guan, <span class="author-self">Longlong Lin</span>, Guoyin Wang. GFork: A Gated Fusion Network on Multi-granularity Heterogeneous Pruning Graphs for Effective Text Classification. Expert Systems With Applications, 2026.
+    Zeli Wang, Yifan Guan, <span class="author-self">Longlong Lin</span>*, Guoyin Wang. GFork: A Gated Fusion Network on Multi-granularity Heterogeneous Pruning Graphs for Effective Text Classification. Expert Systems With Applications, 2026.
     <span class="badge badge-cas1">中科院一区</span>
     <details style="display: inline-block;">
       <summary class="cite-btn"><i class="fa fa-quote-right"></i> Cite</summary>
@@ -296,7 +296,7 @@ A full list of publications can be found at [<i class="fa fa-graduation-cap"></i
 
   <li>
     <span class="pub-id"></span>
-    Zeli Wang, Tianhao Pu, Shuyin Xia, <span class="author-self">Longlong Lin</span>, Linpin Liu, Guoyin Wang. GBDE: Granular-ball Textual Adversarial Attacks with Differential Evolution. IEEE Transactions on Big Data, 2026.
+    Zeli Wang, Tianhao Pu, Shuyin Xia*, <span class="author-self">Longlong Lin</span>*, Linpin Liu, Guoyin Wang. GBDE: Granular-ball Textual Adversarial Attacks with Differential Evolution. IEEE Transactions on Big Data, 2026.
     <span class="badge">中科院2区</span>
     <details style="display: inline-block;">
       <summary class="cite-btn"><i class="fa fa-quote-right"></i> Cite</summary>
@@ -316,7 +316,7 @@ A full list of publications can be found at [<i class="fa fa-graduation-cap"></i
 
   <li>
     <span class="pub-id"></span>
-  Yihan Wang,   <span class="author-self">Longlong Lin</span>, Jin Zhao, Zeli Wang. LNAHC: Lightweight Neural Attributed Hypergraph Clustering via Multi-hop Attributed HNCut. ACM MM, 2026.
+  Yihan Wang,   <span class="author-self">Longlong Lin</span>*, Jin Zhao, Zeli Wang. LNAHC: Lightweight Neural Attributed Hypergraph Clustering via Multi-hop Attributed HNCut. ACM MM, 2026.
     <span class="badge badge-ccfa">CCF-A会议</span>
     <span class="badge badge-info">ACCEPT</span>
   </li>
@@ -533,7 +533,7 @@ A full list of publications can be found at [<i class="fa fa-graduation-cap"></i
 
   <li>
     <span class="pub-id"></span>
-    Tao Liu (本科生), <span class="author-self">Longlong Lin</span>, Yunfeng Yu, Xi Ou, Youan Zhang, Zhiqiu Ye, Tao Jia. CoATA: Effective Co-Augmentation of Topology and Attribute for Graph Neural Networks. ICMR, 2025.
+    Tao Liu (本科生), <span class="author-self">Longlong Lin</span>*, Yunfeng Yu, Xi Ou, Youan Zhang, Zhiqiu Ye, Tao Jia. CoATA: Effective Co-Augmentation of Topology and Attribute for Graph Neural Networks. ICMR, 2025.
     <span class="badge">CCF-B会议</span>
     <details style="display: inline-block;">
       <summary class="cite-btn"><i class="fa fa-quote-right"></i> Cite</summary>
@@ -723,7 +723,7 @@ A full list of publications can be found at [<i class="fa fa-graduation-cap"></i
 
   <li>
     <span class="pub-id"></span>
-    Yue He, <span class="author-self">Longlong Lin</span>, Pingpeng Yuan, Rong-Hua Li, Tao Jia, Zeli Wang. CCSS: Towards Conductance-based Community Search with Size Constraints. Expert Systems with Applications, 2024.
+    Yue He, <span class="author-self">Longlong Lin</span>*, Pingpeng Yuan, Rong-Hua Li, Tao Jia, Zeli Wang. CCSS: Towards Conductance-based Community Search with Size Constraints. Expert Systems with Applications, 2024.
     <span class="badge badge-cas1">中科院一区</span>
     <details style="display: inline-block;">
       <summary class="cite-btn"><i class="fa fa-quote-right"></i> Cite</summary>
@@ -741,7 +741,7 @@ A full list of publications can be found at [<i class="fa fa-graduation-cap"></i
 
   <li>
     <span class="pub-id"></span>
-    Yunfeng Yu, <span class="author-self">Longlong Lin</span>, Qiyu Liu, Zeli Wang, Xi Ou, Tao Jia. GSD-GNN: Generalizable and Scalable Algorithms for Decoupled Graph Neural Networks. ICMR, 2024.
+    Yunfeng Yu, <span class="author-self">Longlong Lin</span>*, Qiyu Liu, Zeli Wang, Xi Ou, Tao Jia. GSD-GNN: Generalizable and Scalable Algorithms for Decoupled Graph Neural Networks. ICMR, 2024.
     <span class="badge">CCF-B会议</span>
     <details style="display: inline-block;">
       <summary class="cite-btn"><i class="fa fa-quote-right"></i> Cite</summary>
