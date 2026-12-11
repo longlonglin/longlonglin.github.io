@@ -70,10 +70,15 @@ redirect_from:
 
 ---
 
- 🏆 Selected Awards (指导学生获奖)
+ 🏆 Selected Awards (学生获奖)
 
 <div class="award-list" style="margin-top: 20px;">
 
+  <div class="award-item">
+    <span class="award-year">2026</span> 
+    <strong>首届CANN挑战赛全国总决赛二等奖(3/1.7w+)及西南赛区一等奖（1/3033）</strong> <br>
+    <small>李在希、李良琦、唐若尧</small>
+  </div>
 
   <div class="award-item">
     <span class="award-year">2026</span> 
