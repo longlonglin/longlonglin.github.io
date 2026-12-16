@@ -106,6 +106,14 @@ A full list of publications can be found at [<i class="fa fa-graduation-cap"></i
 
   <li>
     <span class="pub-id"></span>
+ <span class="author-self">Longlong Lin</span>, Qiangqiang Dai, Jin Zhao, Hongchao Qin, Zeli Wang. MgcCT: Motif-Preserving Graph Clustering on Continuous-Time Temporal Graphs. VLDB, 2027.
+    <span class="badge badge-ccfa">CCF-A会议</span>
+    <span class="badge badge-info">ACCEPT</span>
+  </li>
+
+
+  <li>
+    <span class="pub-id"></span>
  Yihan Wang,  <span class="author-self">Longlong Lin</span>*, Jin Zhao, Zeli Wang. LATCH: LLM-Guided Text-Attributed Hypergraph Clustering via Risk-Aware Hyperedge Correction. KDD, 2027.
     <span class="badge badge-ccfa">CCF-A会议</span>
     <span class="badge badge-info">ACCEPT</span>
